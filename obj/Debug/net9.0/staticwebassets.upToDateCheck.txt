@@ -1,0 +1,8 @@
+wwwroot\Error.html
+wwwroot\Script.js
+wwwroot\Style.css
+wwwroot\index.html
+C:\Users\ANIL\Day26_assignment1\wwwroot\Error.html
+C:\Users\ANIL\Day26_assignment1\wwwroot\Script.js
+C:\Users\ANIL\Day26_assignment1\wwwroot\Style.css
+C:\Users\ANIL\Day26_assignment1\wwwroot\index.html
